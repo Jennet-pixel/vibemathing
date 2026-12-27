@@ -1,0 +1,102 @@
+NumPy 2.3.5; SciPy 1.17.0
+PASS: ordinary 3x3, S=15; all model rows, bounds, fixed MILP; corrupted square rejected
+PASS: ordinary 4x4, S=34; all model rows, bounds, fixed MILP; corrupted square rejected
+PASS: ordinary 6x6, S=111; all model rows, bounds, fixed MILP; corrupted square rejected
+PASS: exact cube tests, binary decoding, invalid cube squares.
+Root range: 1..36; time limit: 60 s; variables: 1329; constraints: 119
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 9e+04]
+  Cost   [0e+00, 0e+00]
+  Bound  [1e+00, 7e+04]
+  RHS    [1e+00, 1e+00]
+Presolving model
+117 rows, 1324 cols, 11992 nonzeros  0s
+117 rows, 1321 cols, 10813 nonzeros  0s
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   117 rows
+   1321 cols (1293 binary, 28 integer, 0 implied int., 0 continuous)
+   10813 nonzeros
+MIP-Timing:       0.033 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      2       506     0.1s
+
+0.1% inactive integer columns, restarting
+Model after restart has 117 rows, 1320 cols (1292 bin., 28 int., 0 impl., 0 cont.), and 10802 nonzeros
+
+MIP-Timing:         1.4 - starting analytic centre calculation
+         0       0         0   0.00%   0               inf                  inf       19      0      0     11481     1.4s
+         0       0         0   0.00%   0               inf                  inf       19      9      4     11659     1.4s
+
+Symmetry detection completed in 0.0s
+Found 2 generator(s)
+
+       580      33       244  18.55%   0               inf                  inf      398     29   2149     80561     6.4s
+      1631      53       733  23.42%   0               inf                  inf      940     30   5968    174622    11.4s
+
+Restarting search from the root node
+Model after restart has 117 rows, 1302 cols (1296 bin., 6 int., 0 impl., 0 cont.), and 10730 nonzeros
+
+MIP-Timing:          13 - starting analytic centre calculation
+      2026       0         0   0.00%   0               inf                  inf       43      0      0    209606    13.4s
+      2026       0         0   0.00%   0               inf                  inf       43      2      5    210005    13.5s
+      2899      33       398  12.28%   0               inf                  inf      727     21   2479    302124    18.5s
+      4010      59       914  16.56%   0               inf                  inf      849     17   5357    403290    23.5s
+      5036      92      1388  16.81%   0               inf                  inf      818     38   8294    511627    28.5s
+
+Restarting search from the root node
+Model after restart has 117 rows, 1302 cols (1297 bin., 5 int., 0 impl., 0 cont.), and 10730 nonzeros
+
+MIP-Timing:          29 - starting analytic centre calculation
+      5259       0         0   0.00%   0               inf                  inf       31      0      0    531853    29.5s
+      5259       0         0   0.00%   0               inf                  inf       31      3      5    531908    29.5s
+      5435       5        77   4.19%   0               inf                  inf      301     27   1029    599391    34.5s
+      6438      31       538  10.32%   0               inf                  inf      808     28   3996    702504    39.5s
+      7234      59       916  11.13%   0               inf                  inf      904     50   6537    794202    44.5s
+      8240      91      1383  11.18%   0               inf                  inf      880     40   9007    902048    49.5s
+      9010     116      1747  11.21%   0               inf                  inf      900     75   9889    997026    54.5s
+
+Restarting search from the root node
+Model after restart has 117 rows, 1300 cols (1296 bin., 4 int., 0 impl., 0 cont.), and 10721 nonzeros
+
+MIP-Timing:          56 - starting analytic centre calculation
+      9220       0         0   0.00%   0               inf                  inf       17      0      0     1021k    55.6s
+      9220       0         0   0.00%   0               inf                  inf       17      5      2     1021k    55.7s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+      9837      25       285  17.46%   0               inf                  inf      495     50   1923     1099k    60.0s
+
+Solving report
+  Status            Time limit reached
+  Primal bound      inf
+  Dual bound        0
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            60.00 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 3
+  Nodes             9837
+  Repair LPs        0 (0 feasible; 0 iterations)
+  LP iterations     1099626 (total)
+                    0 (strong br.)
+                    53862 (separation)
+                    97954 (heuristics)
+Elapsed solver call: 60.007 s
+Solver status 1: Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
+MIP nodes (SciPy result): not returned; see HiGHS log
+No candidate returned. No claim about unrestricted existence.

@@ -1,0 +1,212 @@
+NumPy 2.3.5; SciPy 1.17.0
+
+=== plain: 89 rows, 1297 variables; time_limit=15.0s ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 9e+04]
+  Cost   [0e+00, 0e+00]
+  Bound  [1e+00, 7e+04]
+  RHS    [1e+00, 1e+00]
+Presolving model
+89 rows, 1296 cols, 7344 nonzeros  0s
+89 rows, 1293 cols, 6183 nonzeros  0s
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   89 rows
+   1293 cols (1293 binary, 0 integer, 0 implied int., 0 continuous)
+   6183 nonzeros
+MIP-Timing:       0.028 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      0       209     0.0s
+
+Symmetry detection completed in 0.0s
+Found 2 generator(s)
+
+       787      38       360   1.84%   0               inf                  inf      612     31   1982     73310     5.6s
+
+Restarting search from the root node
+Model after restart has 89 rows, 1289 cols (1289 bin., 0 int., 0 impl., 0 cont.), and 6160 nonzeros
+
+MIP-Timing:         7.8 - starting analytic centre calculation
+      1207       0         0   0.00%   0               inf                  inf       32      0      0    111311     7.8s
+      1207       0         0   0.00%   0               inf                  inf       32      0      4    111311     7.8s
+
+Symmetry detection completed in 0.0s
+Found 1 full orbitope(s) acting on 718 columns
+
+      2453      78       570   0.73%   0               inf                  inf     1050     28   2916    202562    13.7s
+      2786     100       723   0.75%   0               inf                  inf     1093     13   3627    218903    15.0s
+
+Solving report
+  Status            Time limit reached
+  Primal bound      inf
+  Dual bound        0
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            15.00 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 5
+  Nodes             2786
+  Repair LPs        0 (0 feasible; 0 iterations)
+  LP iterations     218903 (total)
+                    0 (strong br.)
+                    4598 (separation)
+                    110658 (heuristics)
+RESULT mode=plain elapsed=15.010834s status=1 scipy_nodes=None
+Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
+No candidate returned.
+
+=== mod: 119 rows, 1329 variables; time_limit=15.0s ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 9e+04]
+  Cost   [0e+00, 0e+00]
+  Bound  [1e+00, 7e+04]
+  RHS    [1e+00, 1e+00]
+Presolving model
+117 rows, 1324 cols, 11992 nonzeros  0s
+117 rows, 1321 cols, 10813 nonzeros  0s
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   117 rows
+   1321 cols (1293 binary, 28 integer, 0 implied int., 0 continuous)
+   10813 nonzeros
+MIP-Timing:       0.035 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      2       506     0.1s
+
+0.1% inactive integer columns, restarting
+Model after restart has 117 rows, 1320 cols (1292 bin., 28 int., 0 impl., 0 cont.), and 10802 nonzeros
+
+MIP-Timing:         1.5 - starting analytic centre calculation
+         0       0         0   0.00%   0               inf                  inf       19      0      0     11481     1.5s
+         0       0         0   0.00%   0               inf                  inf       19      9      4     11659     1.6s
+
+Symmetry detection completed in 0.0s
+Found 2 generator(s)
+
+       517      32       215  17.75%   0               inf                  inf      403     39   1923     75276     6.6s
+      1337      47       599  23.32%   0               inf                  inf      906     17   4988    150967    11.6s
+      1806      62       817  23.42%   0               inf                  inf      984     22   6289    189084    15.0s
+
+Solving report
+  Status            Time limit reached
+  Primal bound      inf
+  Dual bound        0
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            15.00 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 3
+  Nodes             1806
+  Repair LPs        0 (0 feasible; 0 iterations)
+  LP iterations     189084 (total)
+                    0 (strong br.)
+                    10475 (separation)
+                    30788 (heuristics)
+RESULT mode=mod elapsed=15.006495s status=1 scipy_nodes=None
+Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
+No candidate returned.
+
+=== special: 126 rows, 1329 variables; time_limit=15.0s ===
+Running HiGHS 1.8.0 (git hash: 222cce7): Copyright (c) 2024 HiGHS under MIT licence terms
+Coefficient ranges:
+  Matrix [1e+00, 9e+04]
+  Cost   [0e+00, 0e+00]
+  Bound  [1e+00, 7e+04]
+  RHS    [1e+00, 6e+00]
+Presolving model
+124 rows, 1324 cols, 12580 nonzeros  0s
+124 rows, 1321 cols, 11398 nonzeros  0s
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   124 rows
+   1321 cols (1299 binary, 22 integer, 0 implied int., 0 continuous)
+   11398 nonzeros
+MIP-Timing:       0.048 - starting analytic centre calculation
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic; L => Sub-MIP;
+     P => Empty MIP; R => Randomized rounding; S => Solve LP; T => Evaluate node; U => Unbounded;
+     z => Trivial zero; l => Trivial lower; u => Trivial upper; p => Trivial point
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.0s
+         0       0         0   0.00%   0               inf                  inf        0      0      6       499     0.1s
+
+1.2% inactive integer columns, restarting
+Model after restart has 124 rows, 1305 cols (1296 bin., 9 int., 0 impl., 0 cont.), and 11334 nonzeros
+
+MIP-Timing:         2.7 - starting analytic centre calculation
+         0       0         0   0.00%   0               inf                  inf       21      0      0     18877     2.7s
+         0       0         0   0.00%   0               inf                  inf       21      8      6     19217     2.7s
+
+Symmetry detection completed in 0.0s
+Found 1 generator(s)
+
+       683      31       304   9.42%   0               inf                  inf      565     51   1992     93835     7.7s
+      1146      47       513  10.75%   0               inf                  inf      777     40   3168    147636    12.7s
+      1363      66       607  10.96%   0               inf                  inf      949     56   3830    166458    15.0s
+
+Solving report
+  Status            Time limit reached
+  Primal bound      inf
+  Dual bound        0
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            15.00 (total)
+                    0.00 (presolve)
+                    0.00 (solve)
+                    0.00 (postsolve)
+  Max sub-MIP depth 3
+  Nodes             1363
+  Repair LPs        0 (0 feasible; 0 iterations)
+  LP iterations     166458 (total)
+                    0 (strong br.)
+                    10546 (separation)
+                    25205 (heuristics)
+RESULT mode=special elapsed=15.007773s status=1 scipy_nodes=None
+Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
+No candidate returned.
+POSITIVE_CONTROL order=3 power=1 free search status=0 elapsed=0.037575s
+exact_check=True; S = 15; square=[[2, 9, 4], [7, 5, 3], [6, 1, 8]]
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+POSITIVE_CONTROL order=4 power=1 free search status=0 elapsed=1.957787s
+exact_check=True; S = 34; square=[[2, 11, 14, 7], [5, 16, 9, 4], [15, 6, 3, 10], [12, 1, 8, 13]]
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+POSITIVE_CONTROL order=6 power=1 free search status=1 elapsed=5.123522s
+No candidate returned.
+Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
+CUBE_SEMIMAGIC_CONTROL fixed witness: status=0 elapsed=0.004500s
+exact_semimagic_check=True; S=7095816; roots=[[2, 108, 180, 16], [160, 135, 81, 20], [144, 150, 90, 18], [24, 9, 15, 192]]; diagonals=[10267271, 3924361]; full_magic=False
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
+CUBE_SEMIMAGIC_CONTROL free: status=0 elapsed=0.324094s
+exact_semimagic_check=True; S=7095816; roots=[[135, 108, 9, 150], [81, 180, 15, 90], [20, 16, 192, 18], [160, 2, 24, 144]]; diagonals=[18356247, 7478471]; full_magic=False
+Optimization terminated successfully. (HiGHS Status 7: Optimal)
